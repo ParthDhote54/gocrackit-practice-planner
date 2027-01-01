@@ -1,0 +1,208 @@
+{
+  "sessions": [
+    {
+      "id": "1",
+      "label": "Mock interview 1",
+      "summary": "Your mentor suggested recording an answer and listening back for structure and creativity.",
+      "competencies": [
+        {
+          "label": "Problem solving",
+          "rating": "Good",
+          "cell": "D3"
+        },
+        {
+          "label": "Communication",
+          "rating": "Good",
+          "cell": "E3"
+        },
+        {
+          "label": "Customer and business understanding",
+          "rating": "Good",
+          "cell": "F3"
+        },
+        {
+          "label": "Leadership",
+          "rating": "Good",
+          "cell": "G3"
+        },
+        {
+          "label": "Entrepreneurial drive",
+          "rating": "Good",
+          "cell": "H3"
+        }
+      ],
+      "practice": {
+        "id": "record-and-revise",
+        "version": 1,
+        "focus": "Structure and originality",
+        "title": "Record a PM answer, then make it sharper",
+        "why": "Playback lets you hear where your reasoning is hard to follow. A second take gives you a way to verify that the structure is clearer and that you added a distinct idea.",
+        "minutes": 20,
+        "steps": [
+          "Pick a product design prompt. Try “How would you improve a photo-sharing app for travelers?” and record a three-minute first take.",
+          "Listen back. Mark one point where your reasoning is hard to follow and one place where you could offer a different idea.",
+          "Record again. State the user and problem up front, then explain your idea and one way you would test it."
+        ],
+        "criteria": [
+          "You recorded two takes of the same prompt.",
+          "In the second take, you named the user and problem before the solution and added one idea absent from the first take."
+        ],
+        "evidence": [
+          {
+            "kind": "mentor_feedback",
+            "worksheet": "Feedback",
+            "cell": "I3",
+            "line": null,
+            "speaker": "mentor",
+            "excerpt": null
+          },
+          {
+            "kind": "transcript",
+            "worksheet": "Fictionalised Transcript",
+            "cell": "B2",
+            "line": 188,
+            "speaker": "mentor",
+            "excerpt": null
+          }
+        ]
+      },
+      "notices": []
+    },
+    {
+      "id": "2",
+      "label": "Mock interview 2",
+      "summary": "Your mentor called out product sense and asked you to consider whether a problem matters to other users.",
+      "competencies": [
+        {
+          "label": "Problem solving",
+          "rating": "Average",
+          "cell": "D4"
+        },
+        {
+          "label": "Communication",
+          "rating": "Average",
+          "cell": "E4"
+        },
+        {
+          "label": "Customer and business understanding",
+          "rating": "Average",
+          "cell": "F4"
+        },
+        {
+          "label": "Leadership",
+          "rating": "Average",
+          "cell": "G4"
+        },
+        {
+          "label": "Entrepreneurial drive",
+          "rating": "Average",
+          "cell": "H4"
+        }
+      ],
+      "practice": {
+        "id": "customer-first-case",
+        "version": 1,
+        "focus": "Customer-first product sense",
+        "title": "Solve a product case from the user’s perspective",
+        "why": "The mentor challenged whether the problem matters beyond your own experience. Practicing that judgment first makes it easier to explain which solution you would prioritize and why.",
+        "minutes": 25,
+        "steps": [
+          "Take the prompt “Improve an existing feature in a grocery delivery app.” Choose one user segment and write a problem statement for that group.",
+          "Write two questions you would ask to verify how often the problem occurs and how much it matters. Mark any assumptions you make.",
+          "Compare two solutions, choose one with a clear trade-off, and give a three-minute answer ending with one success metric."
+        ],
+        "criteria": [
+          "Your answer names a user segment, a problem, and a way to verify that the problem is significant.",
+          "You compare two options, explain one trade-off, and propose one measurable outcome."
+        ],
+        "evidence": [
+          {
+            "kind": "mentor_feedback",
+            "worksheet": "Feedback",
+            "cell": "I4",
+            "line": null,
+            "speaker": "mentor",
+            "excerpt": null
+          },
+          {
+            "kind": "transcript",
+            "worksheet": "Fictionalised Transcript",
+            "cell": "B3",
+            "line": 389,
+            "speaker": "mentor",
+            "excerpt": null
+          }
+        ]
+      },
+      "notices": []
+    },
+    {
+      "id": "3",
+      "label": "Mock interview 3",
+      "summary": "Your mentor flagged the failure question as a moment where you could be better prepared and suggested using STAR.",
+      "competencies": [
+        {
+          "label": "Problem solving",
+          "rating": "Excellent",
+          "cell": "D2"
+        },
+        {
+          "label": "Communication",
+          "rating": "Good",
+          "cell": "E2"
+        },
+        {
+          "label": "Customer and business understanding",
+          "rating": "Excellent",
+          "cell": "F2"
+        },
+        {
+          "label": "Leadership",
+          "rating": "Excellent",
+          "cell": "G2"
+        },
+        {
+          "label": "Entrepreneurial drive",
+          "rating": "Excellent",
+          "cell": "H2"
+        }
+      ],
+      "practice": {
+        "id": "star-failure-story",
+        "version": 1,
+        "focus": "Behavioral storytelling",
+        "title": "Rehearse one failure story using STAR",
+        "why": "The mentor named a specific question that caught you off guard. Preparing one story gives you a concrete answer to rehearse and refine before the next interview.",
+        "minutes": 15,
+        "steps": [
+          "Choose a real setback you can discuss without sharing identifying or confidential details.",
+          "Outline four short beats: Situation, Task, Action, and Result. Name your own decision, what happened, and what you changed afterward.",
+          "Say it aloud in two minutes. Trim context if it crowds out your action, the outcome, or what you learned."
+        ],
+        "criteria": [
+          "Your two-minute answer covers all four STAR beats and describes your own action.",
+          "You state a specific outcome and one change you made afterward. Use a number only if you can substantiate it."
+        ],
+        "evidence": [
+          {
+            "kind": "mentor_feedback",
+            "worksheet": "Feedback",
+            "cell": "I2",
+            "line": null,
+            "speaker": "mentor",
+            "excerpt": null
+          },
+          {
+            "kind": "transcript",
+            "worksheet": "Fictionalised Transcript",
+            "cell": "B4",
+            "line": 1225,
+            "speaker": "mentor",
+            "excerpt": null
+          }
+        ]
+      },
+      "notices": []
+    }
+  ]
+}
