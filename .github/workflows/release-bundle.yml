@@ -18,12 +18,10 @@ jobs:
         with:
           node-version: "24"
       - uses: astral-sh/setup-uv@v7
-      - name: Build frontend and vendor Worker dependencies
+      - name: Build frontend
         run: |
           npm --prefix frontend ci
           npm --prefix frontend run build
-          uv python install 3.14
-          uv run --locked --python 3.14 pywrangler sync
       - name: Package the audited release files
         run: |
           python - <<'PY'
@@ -39,13 +37,14 @@ jobs:
           )
           PY
           mkdir -p release/frontend release/server
-          cp worker.py wrangler.toml release/
+          cp worker.py wrangler.toml pyproject.toml uv.lock release/
           cp server/{__init__,app,contracts}.py release/server/
           cp -R frontend/dist release/frontend/
           cp data/practice-plans.json release/frontend/dist/release-catalog.json
-          cp -R python_modules release/
+          uv python install 3.14
+          (cd release && uv run --locked --python 3.14 pywrangler sync)
           printf '%s\n' "$GITHUB_SHA" > release/commit.sha
-          tar -czf worker-release.tar.gz -C release .
+          tar -czf worker-release.tar.gz -C release worker.py wrangler.toml server frontend python_modules commit.sha
       - uses: actions/upload-artifact@v4
         with:
           name: worker-release
