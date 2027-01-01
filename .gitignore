@@ -17,8 +17,10 @@ service-account*.json
 .vercel/
 .wrangler/
 .venv/
+.venv-workers/
 .uv-cache/
 python_modules/
+pylock.toml
 frontend/dist/
 node_modules/
 __pycache__/

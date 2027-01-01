@@ -1,0 +1,53 @@
+name: Build Cloudflare release bundle
+
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  package:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "24"
+      - uses: astral-sh/setup-uv@v7
+      - name: Build frontend and vendor Worker dependencies
+        run: |
+          npm --prefix frontend ci
+          npm --prefix frontend run build
+          uv python install 3.14
+          uv run --locked --python 3.14 pywrangler sync
+      - name: Package the audited release files
+        run: |
+          python - <<'PY'
+          import json
+          from pathlib import Path
+
+          catalog = json.loads(Path("data/practice-plans.json").read_bytes())
+          assert len(catalog["sessions"]) == 3
+          assert all(
+              evidence["excerpt"] is None
+              for session in catalog["sessions"]
+              for evidence in session["practice"]["evidence"]
+          )
+          PY
+          mkdir -p release/frontend release/server
+          cp worker.py wrangler.toml release/
+          cp server/{__init__,app,contracts}.py release/server/
+          cp -R frontend/dist release/frontend/
+          cp data/practice-plans.json release/frontend/dist/release-catalog.json
+          cp -R python_modules release/
+          printf '%s\n' "$GITHUB_SHA" > release/commit.sha
+          tar -czf worker-release.tar.gz -C release .
+      - uses: actions/upload-artifact@v4
+        with:
+          name: worker-release
+          path: worker-release.tar.gz
+          retention-days: 7

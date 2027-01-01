@@ -46,7 +46,7 @@ Either command also accepts the original XLSX. The first command writes the full
 
 ## Production build
 
-Cloudflare serves the Vite build as static assets and routes `/api/*` to the FastAPI Worker. Use a clean checkout or an archive of the selected commit, build with `npm ci` and `npm run build` in `frontend/`, then copy the tracked `data/practice-plans.json` to `frontend/dist/release-catalog.json`. With Wrangler authenticated, run `uv run pywrangler deploy --var "APP_REVISION:<commit-sha>"` from the project root. The API includes the deployed SHA in the `X-App-Revision` header.
+Cloudflare serves the Vite build as static assets and routes `/api/*` to the FastAPI Worker. The manual **Build Cloudflare release bundle** workflow builds the selected commit on Linux and packages only the publication catalog, compiled assets, Worker code, and Python runtime dependencies. In the extracted bundle, run `wrangler deploy --var "APP_REVISION:<commit-sha>"` with the authenticated Cloudflare CLI. The API includes the deployed SHA in the `X-App-Revision` header.
 
 ## Sample finding and pilot
 
