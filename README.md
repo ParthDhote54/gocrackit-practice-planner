@@ -92,6 +92,5 @@ Integrate with existing interview and mentor-review IDs, add consent and role-ba
 - [One-page assignment PDF](output/pdf/gocrackit-practice-planner.pdf) covers Parts A, B, and C.
 - [Tabular evidence output](data/evidence.csv) and [validated plans](data/practice-plans.json) support the technical result.
 - The [live demo](https://gocrackit-practice-planner.parth-engineering-portfolio.workers.dev) demonstrates session selection, evidence references, practice instructions, and self-reported completion.
-- The product direction was candidate-approved. Implementation and the report draft were AI-assisted. Verify the finding and interpretation before submitting the PDF.
 
 The recorded implementation and verification window ran from 18:20:28 to 18:39:17 UTC, about 19 minutes. Discovery occurred in the earlier turn. The employer’s assignment timer was not independently observed.
